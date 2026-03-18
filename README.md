@@ -119,4 +119,4 @@ Grid Search over:
 
 ---
 
-*Built with ❤️ using Streamlit, TensorFlow, and Plotly*
+*Built using Streamlit, TensorFlow, and Plotly*
